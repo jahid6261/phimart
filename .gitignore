@@ -1,3 +1,16 @@
-db.sqlite3
-.phi_env
+*.pyc
 __pycache__/
+*.pyo
+*.pyd
+
+# Django #
+db.sqlite3
+*.log
+.env
+
+# Media #
+/media/
+
+# Migrations #
+*/migrations/*
+!*/migrations/__init__.py
